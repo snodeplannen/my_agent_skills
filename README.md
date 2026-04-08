@@ -31,7 +31,10 @@ my_agent_skills/
 ├── google-gemini/             ← Skills for Google Gemini Code Assist & Jules
 │   └── README.md
 │
-└── generic/                   ← Agent-agnostic skills (agentskills.io compatible)
+├── generic/                   ← Agent-agnostic skills (agentskills.io compatible)
+│   └── README.md
+│
+└── antigravity/               ← Skills for Antigravity (https://antigravity.google/)
     └── README.md
 ```
 
@@ -63,6 +66,7 @@ Each agent directory follows the same internal layout:
 | `github-copilot/` | [GitHub Copilot](https://github.com/features/copilot) | `.github/copilot-instructions.md` · `.github/agents/*.yml` |
 | `google-gemini/` | [Gemini Code Assist / Jules](https://cloud.google.com/gemini/docs/codeassist/overview) | `GEMINI.md` · `.gemini/styleguide.md` |
 | `generic/` | Any agent (agentskills.io) | `AGENTS.md` · skill YAML files |
+| `antigravity/` | [Antigravity](https://antigravity.google/) | `ANTIGRAVITY.md` · `.antigravity/rules/*.md` |
 
 ---
 
