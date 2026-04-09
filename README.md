@@ -34,6 +34,9 @@ my_agent_skills/
 ├── generic/                   ← Agent-agnostic skills (agentskills.io compatible)
 │   └── README.md
 │
+├── personal_prompts/          ← A place to store personal and frequently used system prompts
+│   └── README.md
+│
 └── antigravity/               ← Skills for Antigravity (https://antigravity.google/)
     └── README.md
 ```
@@ -67,6 +70,32 @@ Each agent directory follows the same internal layout:
 | `google-gemini/` | [Gemini Code Assist / Jules](https://cloud.google.com/gemini/docs/codeassist/overview) | `GEMINI.md` · `.gemini/styleguide.md` |
 | `generic/` | Any agent (agentskills.io) | `AGENTS.md` · skill YAML files |
 | `antigravity/` | [Antigravity](https://antigravity.google/) | `ANTIGRAVITY.md` · `.antigravity/rules/*.md` |
+
+---
+
+## Recently Added Custom Skills
+
+A variety of highly specialized skills have been added to the project, primarily located within the `antigravity` platform folder or under generic `TEST` branches for integration. 
+
+### 1. IDA Pro Development & Reverse Engineering
+Located in: [`antigravity/project/IDA_PRO_plugin_design_modern_API_skills`](antigravity/project/IDA_PRO_plugin_design_modern_API_skills/README.md)
+* **ida-python-project-setup** & **ida-python-plugin-lifecycle**: Manage the structural setup, CI layout, and execution environment of complex UI-based and headless IDAPython scripts.
+* **ida-python-api-strategy**: Focuses on bridging the modern `ida_domain` API versus legacy `ida_*` wrappers.
+* **ida-python-code-quality**, **ida-python-logging-errors**, **ida-python-testing**: Enforce rigorous typing, proper error degradation, Google-style docstrings, and layered testing in reverse-engineering components.
+* **ida-python-reverse-engineering**: Applies advanced pattern-based analysis, like control flow graph construction and automated resolving of indirect calls.
+
+### 2. IDA Pro Headless Automation & Tooling
+Located in: [`antigravity/project/IDA_Pro_CLI-based_headless_based`](antigravity/project/IDA_Pro_CLI-based_headless_based/README.md)
+* **extract-hexrays-context**: Interfaces with the Hex-Rays Decompiler to dump C pseudo-code.
+* **search-ida-docs**: Allows the AI to query the local IDA Pro Domain API documentation and C++ headers to avoid hallucinations.
+* **scaffold-worker-task** & **scaffold-unit-tests**: Quickly scaffold background execution queues and isolated pytest fixtures.
+* **run-headless-ida-tests**: Standardizes the execution of headless test suites inside of an activated IDA Pro instance.
+
+### 3. Global & Tooling Enhancements
+Located in: `antigravity/global` or generic directories.
+* **windows-build-environment**: Dynamically configures PowerShell sessions with MSVC, MinGW, or CMake.
+* **docfx-csharp-setup**: Governs C# documentation generation using `docfx`.
+* **burp-suite-testing** / **dotnet-autodebug**: Provide specialized testing, intercepting, and runtime debugging parameters for .NET crash dumps and web interception.
 
 ---
 
